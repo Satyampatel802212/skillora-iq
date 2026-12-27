@@ -1,0 +1,6 @@
+{
+  "name": "SkillLens",
+  "description": "Resume and job description workbench for skill extraction, match scoring, gap analysis, and recommended learning paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

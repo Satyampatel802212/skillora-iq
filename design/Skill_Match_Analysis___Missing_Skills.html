@@ -1,0 +1,551 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Match Analysis &amp; Missing Skills — SkillLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b072eefd3a2dce2f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2563EB',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#5C0125',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7A1C3A',
+        'light-on-primary-container': '#FF89A4',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#003316',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004C24',
+        'light-on-tertiary-container': '#7ABC89',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#23191B',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E8D6D8',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F1',
+        'light-surface-container': '#FDE9EB',
+        'light-surface-container-high': '#F7E4E6',
+        'light-surface-container-highest': '#F1DEE0',
+        'light-on-surface': '#23191B',
+        'light-surface-variant': '#F8DCDF',
+        'light-on-surface-variant': '#554245',
+        'light-outline': '#887175',
+        'light-outline-variant': '#DBC0C4',
+        'light-inverse-surface': '#392E2F',
+        'light-inverse-on-surface': '#FFECEE',
+        'light-inverse-primary': '#FFB1C0',
+        'dark-primary': '#FFB1C0',
+        'dark-on-primary': '#63072A',
+        'dark-primary-container': '#7A1C3A',
+        'dark-on-primary-container': '#FF89A4',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#92D6A0',
+        'dark-on-tertiary': '#003919',
+        'dark-tertiary-container': '#004C24',
+        'dark-on-tertiary-container': '#7ABC89',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1113',
+        'dark-on-background': '#F1DEE0',
+        'dark-surface': '#1A1113',
+        'dark-surface-dim': '#1A1113',
+        'dark-surface-bright': '#423638',
+        'dark-surface-container-lowest': '#150C0D',
+        'dark-surface-container-low': '#23191B',
+        'dark-surface-container': '#271D1F',
+        'dark-surface-container-high': '#322729',
+        'dark-surface-container-highest': '#3D3234',
+        'dark-on-surface': '#F1DEE0',
+        'dark-surface-variant': '#554245',
+        'dark-on-surface-variant': '#DBC0C4',
+        'dark-outline': '#A38B8E',
+        'dark-outline-variant': '#554245',
+        'dark-inverse-surface': '#F1DEE0',
+        'dark-inverse-on-surface': '#392E2F',
+        'dark-inverse-primary': '#A03A57',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared App Shell Header (verbatim parity with Resume & Job Upload) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-xl">
+          <!-- Brand Mark -->
+          <a href="#intake" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full pr-gutter-xs">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">SkillLens</span>
+          </a>
+
+          <!-- Primary Navigation -->
+          <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs">
+            <a href="#intake" class="inline-flex items-center gap-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Intake &amp; Upload</span>
+            </a>
+            <a href="#match-report" aria-current="page" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-lg">
+              <span data-design-text-token="label-lg">Match &amp; Gap Report</span>
+            </a>
+            <a href="#learning-paths" class="inline-flex items-center gap-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Learning Paths</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Global Right Utility Slot -->
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">database</span>
+            <span data-design-text-token="mono-sm">REQ-204 Active</span>
+          </span>
+          <div class="inline-flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/60 bg-light-surface-container-lowest">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm">
+              <span data-design-text-token="label-sm">ER</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hidden sm:inline">Elena Rostova</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workbench Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Heading -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Skill Match &amp; Gap Analysis</h1>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Comparing 3 staged resumes against Senior Backend Engineer (REQ-204) across 10 extracted role requirements.</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            <span data-design-text-token="label-lg">View Learning Paths</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Top Summary Metrics Row -->
+      <section aria-label="Cohort match metrics" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-sm h-full">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Top candidate match</span>
+          <div class="flex items-baseline gap-gutter-sm">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-secondary tabular-nums">90%</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Maya Lin</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">9 of 10 required skills verified</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-sm h-full">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Cohort average score</span>
+          <div class="flex items-baseline gap-gutter-sm">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">77%</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">3 candidates</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Scored via semantic skill embeddings</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-sm h-full">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Most frequent skill gap</span>
+          <div class="flex items-baseline gap-gutter-sm">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">LLM Orchestration</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Missing in 2 of 3 candidate resumes</span>
+        </article>
+      </section>
+
+      <!-- Candidate Ranking + Detailed Skill Gap Inspector -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left Column: Ranked Candidate List -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Ranked candidates</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Sorted by match %</span>
+          </div>
+
+          <div id="candidate-selector-list" class="flex flex-col gap-gutter-md">
+            <!-- Candidate 1 (Active) -->
+            <button type="button" data-candidate-id="maya" aria-pressed="true" class="candidate-select-btn text-left bg-light-surface-container-low rounded-lg p-gutter-lg border-2 border-light-primary flex flex-col gap-gutter-sm transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex items-start justify-between gap-gutter-sm w-full">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Maya Lin</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Maya_Lin_Backend.pdf</span>
+                </div>
+                <span class="inline-flex items-center rounded-full bg-light-secondary text-light-on-secondary px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+                  <span data-design-text-token="mono-sm">90%</span>
+                </span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-highest overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full w-11/12"></div>
+              </div>
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-success tabular-nums">9 matched</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-error tabular-nums">1 missing</span>
+              </div>
+            </button>
+
+            <!-- Candidate 2 -->
+            <button type="button" data-candidate-id="priya" aria-pressed="false" class="candidate-select-btn text-left bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/60 hover:bg-light-surface-container-low flex flex-col gap-gutter-sm transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex items-start justify-between gap-gutter-sm w-full">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Priya Nair</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Priya_Nair_NLP.pdf</span>
+                </div>
+                <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-secondary px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+                  <span data-design-text-token="mono-sm">80%</span>
+                </span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-highest overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full w-4/5"></div>
+              </div>
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-success tabular-nums">8 matched</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-error tabular-nums">2 missing</span>
+              </div>
+            </button>
+
+            <!-- Candidate 3 -->
+            <button type="button" data-candidate-id="devon" aria-pressed="false" class="candidate-select-btn text-left bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/60 hover:bg-light-surface-container-low flex flex-col gap-gutter-sm transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex items-start justify-between gap-gutter-sm w-full">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Devon Brooks</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Devon_Brooks_CV.docx</span>
+                </div>
+                <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+                  <span data-design-text-token="mono-sm">60%</span>
+                </span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-highest overflow-hidden">
+                <div class="h-full bg-light-secondary rounded-full w-3/5"></div>
+              </div>
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-success tabular-nums">6 matched</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-error tabular-nums">4 missing</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Detailed Match & Missing Skills Breakdown -->
+        <div class="lg:col-span-8">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-xl">
+            <!-- Detail Header -->
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant/40">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <h2 id="detail-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Maya Lin</h2>
+                  <span id="detail-score-pill" class="inline-flex items-center rounded-full bg-light-secondary text-light-on-secondary px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+                    <span data-design-text-token="mono-sm">90% Match</span>
+                  </span>
+                </div>
+                <p id="detail-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Maya_Lin_Backend.pdf · 12 total skills extracted · 9 of 10 role requirements met</p>
+              </div>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-md">Inspect Learning Plan</span>
+              </button>
+            </header>
+
+            <!-- Missing Skills Section (High Priority for Gap Analysis) -->
+            <section class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-error" aria-hidden="true">warning</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Missing skills (gaps to close)</h3>
+                </div>
+                <span id="detail-missing-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-error tabular-nums">1 missing</span>
+              </div>
+
+              <div id="detail-missing-list" class="flex flex-col gap-gutter-sm">
+                <div class="rounded-lg bg-light-error-container/40 border border-light-error/20 p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="inline-flex items-center rounded-full bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                      <span data-design-text-token="mono-sm">LLM Orchestration</span>
+                    </span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Required for prompt routing &amp; evaluation pipelines</span>
+                  </div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary whitespace-nowrap">Est. 2 wks ramp-up</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Matched Skills Section -->
+            <section class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check_circle</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Matched role requirements</h3>
+                </div>
+                <span id="detail-matched-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">9 matched</span>
+              </div>
+
+              <div id="detail-matched-list" class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">Python</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">FastAPI</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">PostgreSQL</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">NLP</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">React</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">Docker</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">pgvector</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">AsyncIO</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>
+                  <span data-design-text-token="mono-sm">SQLAlchemy</span>
+                </span>
+              </div>
+            </section>
+
+            <!-- Additional Extracted Skills -->
+            <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/40">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Additional skills extracted from resume</span>
+              <div id="detail-bonus-list" class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Redis</span>
+                </span>
+                <span class="inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Kubernetes</span>
+                </span>
+                <span class="inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Pytest</span>
+                </span>
+              </div>
+            </section>
+
+          </article>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const candidates = {
+        maya: {
+          name: 'Maya Lin',
+          score: '90% Match',
+          subtitle: 'Maya_Lin_Backend.pdf · 12 total skills extracted · 9 of 10 role requirements met',
+          missing: [
+            { skill: 'LLM Orchestration', note: 'Required for prompt routing & evaluation pipelines', ramp: 'Est. 2 wks ramp-up' }
+          ],
+          matched: ['Python', 'FastAPI', 'PostgreSQL', 'NLP', 'React', 'Docker', 'pgvector', 'AsyncIO', 'SQLAlchemy'],
+          bonus: ['Redis', 'Kubernetes', 'Pytest']
+        },
+        priya: {
+          name: 'Priya Nair',
+          score: '80% Match',
+          subtitle: 'Priya_Nair_NLP.pdf · 14 total skills extracted · 8 of 10 role requirements met',
+          missing: [
+            { skill: 'FastAPI', note: 'Core API framework for Python microservices', ramp: 'Est. 1 wk ramp-up' },
+            { skill: 'React', note: 'Frontend collaboration for match explainability UI', ramp: 'Est. 3 wks ramp-up' }
+          ],
+          matched: ['Python', 'PostgreSQL', 'NLP', 'LLM Orchestration', 'Docker', 'pgvector', 'AsyncIO', 'SQLAlchemy'],
+          bonus: ['PyTorch', 'spaCy', 'Hugging Face', 'Airflow', 'Ray', 'MLflow']
+        },
+        devon: {
+          name: 'Devon Brooks',
+          score: '60% Match',
+          subtitle: 'Devon_Brooks_CV.docx · 9 total skills extracted · 6 of 10 role requirements met',
+          missing: [
+            { skill: 'FastAPI', note: 'Core API framework for Python microservices', ramp: 'Est. 1 wk ramp-up' },
+            { skill: 'NLP', note: 'Named entity recognition & resume parsing', ramp: 'Est. 3 wks ramp-up' },
+            { skill: 'LLM Orchestration', note: 'Prompt routing & structured skill extraction', ramp: 'Est. 2 wks ramp-up' },
+            { skill: 'pgvector', note: 'Vector similarity search in PostgreSQL', ramp: 'Est. 1 wk ramp-up' }
+          ],
+          matched: ['Python', 'PostgreSQL', 'React', 'Docker', 'AsyncIO', 'SQLAlchemy'],
+          bonus: ['Django', 'TypeScript', 'Celery']
+        }
+      };
+
+      const buttons = document.querySelectorAll('.candidate-select-btn');
+      const detailName = document.getElementById('detail-name');
+      const detailScorePill = document.getElementById('detail-score-pill');
+      const detailSubtitle = document.getElementById('detail-subtitle');
+      const detailMissingCount = document.getElementById('detail-missing-count');
+      const detailMissingList = document.getElementById('detail-missing-list');
+      const detailMatchedCount = document.getElementById('detail-matched-count');
+      const detailMatchedList = document.getElementById('detail-matched-list');
+      const detailBonusList = document.getElementById('detail-bonus-list');
+
+      function renderCandidate(id) {
+        const c = candidates[id];
+        if (!c) return;
+        detailName.textContent = c.name;
+        detailScorePill.querySelector('span').textContent = c.score;
+        detailSubtitle.textContent = c.subtitle;
+        detailMissingCount.textContent = c.missing.length + ' missing';
+        detailMatchedCount.textContent = c.matched.length + ' matched';
+
+        detailMissingList.innerHTML = c.missing.map(function (m) {
+          return '<div class="rounded-lg bg-light-error-container/40 border border-light-error/20 p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">' +
+            '<div class="flex items-center gap-gutter-sm">' +
+              '<span class="inline-flex items-center rounded-full bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-xs font-mono text-mono-sm"><span data-design-text-token="mono-sm">' + m.skill + '</span></span>' +
+              '<span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + m.note + '</span>' +
+            '</div>' +
+            '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary whitespace-nowrap">' + m.ramp + '</span>' +
+          '</div>';
+        }).join('');
+
+        detailMatchedList.innerHTML = c.matched.map(function (s) {
+          return '<span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-mono text-mono-sm">' +
+            '<span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">check</span>' +
+            '<span data-design-text-token="mono-sm">' + s + '</span>' +
+          '</span>';
+        }).join('');
+
+        detailBonusList.innerHTML = c.bonus.map(function (b) {
+          return '<span class="inline-flex items-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-gutter-xs font-mono text-mono-sm">' +
+            '<span data-design-text-token="mono-sm">' + b + '</span>' +
+          '</span>';
+        }).join('');
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('bg-light-surface-container-low', 'border-2', 'border-light-primary');
+            b.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant/60');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant/60');
+          btn.classList.add('bg-light-surface-container-low', 'border-2', 'border-light-primary');
+          renderCandidate(btn.getAttribute('data-candidate-id'));
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

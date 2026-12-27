@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume &amp; Job Upload — SkillLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b072eefd3a2dce2f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2563EB',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#5C0125',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7A1C3A',
+        'light-on-primary-container': '#FF89A4',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#003316',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004C24',
+        'light-on-tertiary-container': '#7ABC89',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#23191B',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E8D6D8',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F1',
+        'light-surface-container': '#FDE9EB',
+        'light-surface-container-high': '#F7E4E6',
+        'light-surface-container-highest': '#F1DEE0',
+        'light-on-surface': '#23191B',
+        'light-surface-variant': '#F8DCDF',
+        'light-on-surface-variant': '#554245',
+        'light-outline': '#887175',
+        'light-outline-variant': '#DBC0C4',
+        'light-inverse-surface': '#392E2F',
+        'light-inverse-on-surface': '#FFECEE',
+        'light-inverse-primary': '#FFB1C0',
+        'dark-primary': '#FFB1C0',
+        'dark-on-primary': '#63072A',
+        'dark-primary-container': '#7A1C3A',
+        'dark-on-primary-container': '#FF89A4',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#92D6A0',
+        'dark-on-tertiary': '#003919',
+        'dark-tertiary-container': '#004C24',
+        'dark-on-tertiary-container': '#7ABC89',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1113',
+        'dark-on-background': '#F1DEE0',
+        'dark-surface': '#1A1113',
+        'dark-surface-dim': '#1A1113',
+        'dark-surface-bright': '#423638',
+        'dark-surface-container-lowest': '#150C0D',
+        'dark-surface-container-low': '#23191B',
+        'dark-surface-container': '#271D1F',
+        'dark-surface-container-high': '#322729',
+        'dark-surface-container-highest': '#3D3234',
+        'dark-on-surface': '#F1DEE0',
+        'dark-surface-variant': '#554245',
+        'dark-on-surface-variant': '#DBC0C4',
+        'dark-outline': '#A38B8E',
+        'dark-outline-variant': '#554245',
+        'dark-inverse-surface': '#F1DEE0',
+        'dark-inverse-on-surface': '#392E2F',
+        'dark-inverse-primary': '#A03A57',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared App Shell Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-xl">
+          <!-- Brand Mark -->
+          <a href="#intake" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full pr-gutter-xs">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">SkillLens</span>
+          </a>
+
+          <!-- Primary Navigation -->
+          <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs">
+            <a href="#intake" aria-current="page" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-lg">
+              <span data-design-text-token="label-lg">Intake &amp; Upload</span>
+            </a>
+            <a href="#match-report" class="inline-flex items-center gap-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Match &amp; Gap Report</span>
+            </a>
+            <a href="#learning-paths" class="inline-flex items-center gap-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Learning Paths</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Global Right Utility Slot -->
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">database</span>
+            <span data-design-text-token="mono-sm">REQ-204 Active</span>
+          </span>
+          <div class="inline-flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/60 bg-light-surface-container-lowest">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm">
+              <span data-design-text-token="label-sm">ER</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hidden sm:inline">Elena Rostova</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workbench Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Heading -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Resume &amp; Job Intake</h1>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Attach a target job description and stage candidate resumes to extract skills, calculate match percentages, and identify upskilling paths.</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button id="switch-req-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Load Requisition</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Top Target Job Description Banner -->
+      <section aria-labelledby="jd-banner-heading">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-lg">
+          <header class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center rounded-full bg-light-secondary text-light-on-secondary px-gutter-md py-gutter-xs font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Target Job Description</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">REQ-204 · Platform Engineering</span>
+              </div>
+              <h2 id="jd-banner-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Senior Backend Engineer (FastAPI, NLP &amp; PostgreSQL)</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">San Francisco, CA (Hybrid) · 10 required skills parsed from requisition</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button id="toggle-jd-btn" type="button" aria-expanded="false" aria-controls="jd-editor-panel" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-sm font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+                <span data-design-text-token="label-md">Edit Job Description</span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Extracted Required Skills Preview -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Extracted role requirements</span>
+              <span id="jd-skill-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10 skills active</span>
+            </div>
+            <div id="jd-skills-container" class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: chip-input -->
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">Python</span>
+                <button type="button" aria-label="Remove Python" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">FastAPI</span>
+                <button type="button" aria-label="Remove FastAPI" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">PostgreSQL</span>
+                <button type="button" aria-label="Remove PostgreSQL" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">NLP</span>
+                <button type="button" aria-label="Remove NLP" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">LLM Orchestration</span>
+                <button type="button" aria-label="Remove LLM Orchestration" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">React</span>
+                <button type="button" aria-label="Remove React" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">Docker</span>
+                <button type="button" aria-label="Remove Docker" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">pgvector</span>
+                <button type="button" aria-label="Remove pgvector" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">AsyncIO</span>
+                <button type="button" aria-label="Remove AsyncIO" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant pl-gutter-md pr-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                <span data-design-text-token="mono-sm">SQLAlchemy</span>
+                <button type="button" aria-label="Remove SQLAlchemy" class="skill-remove-btn inline-flex items-center justify-center w-4 h-4 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">close</span>
+                </button>
+              </span>
+
+              <!-- COMPONENT: chip-with-icon -->
+              <button id="add-skill-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-secondary border border-light-outline-variant px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                <span data-design-text-token="label-md">Add required skill</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Collapsible Raw Job Description Editor -->
+          <div id="jd-editor-panel" hidden class="pt-gutter-md border-t border-light-outline-variant/50 flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Job description source text</span>
+              <textarea id="jd-textarea" rows="4" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">We are hiring a Senior Backend Engineer to build our resume intelligence and skill-graph services. You will design high-throughput FastAPI endpoints, tune NLP and LLM entity extraction pipelines in Python, model candidate skill graphs in PostgreSQL with pgvector, and collaborate with React frontend engineers on match explainability.</textarea>
+            </label>
+            <div class="flex items-center justify-end gap-gutter-sm">
+              <button id="reparse-jd-btn" type="button" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-xs font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Re-extract Skills</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Resume Upload Dropzone + Staged Candidate Queue -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left Column: Resume Dropzone -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Upload candidate resumes</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Drop PDF, DOCX, or plain-text resumes for automatic NLP skill extraction.</p>
+            </div>
+
+            <label id="resume-dropzone" for="resume-file-input" class="rounded-lg border-2 border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-md cursor-pointer transition-colors duration-state-change hover:bg-light-surface-container">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cloud_upload</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Drag &amp; drop resumes here</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PDF, DOCX, or TXT up to 10 MB per file</span>
+              </div>
+              <input id="resume-file-input" type="file" multiple accept=".pdf,.docx,.txt" class="sr-only">
+            </label>
+
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <button id="browse-files-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">upload_file</span>
+                <span data-design-text-token="label-lg">Upload Resumes</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Staged Candidate Resumes Grid -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Staged candidate queue</h2>
+              <span id="queue-count-badge" class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+                <span data-design-text-token="mono-sm">3 ready</span>
+              </span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Parsed via FastAPI · Saved to PostgreSQL</span>
+          </div>
+
+          <div id="candidate-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Candidate Card 1 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="candidate-card bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Maya Lin</h3>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Maya_Lin_Backend.pdf · 418 KB</p>
+                  </div>
+                  <!-- COMPONENT: button-icon -->
+                  <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Maya Lin" class="remove-candidate-btn inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                  </button>
+                </header>
+
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">Python</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">FastAPI</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">PostgreSQL</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums">
+                    <span data-design-text-token="mono-sm">+9 more</span>
+                  </span>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">12 skills extracted</span>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Inspect Skills</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Candidate Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="candidate-card bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Devon Brooks</h3>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Devon_Brooks_CV.docx · 312 KB</p>
+                  </div>
+                  <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Devon Brooks" class="remove-candidate-btn inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                  </button>
+                </header>
+
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">Python</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">React</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">PostgreSQL</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums">
+                    <span data-design-text-token="mono-sm">+6 more</span>
+                  </span>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">9 skills extracted</span>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Inspect Skills</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Candidate Card 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="candidate-card bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Priya Nair</h3>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Priya_Nair_NLP.pdf · 504 KB</p>
+                  </div>
+                  <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Priya Nair" class="remove-candidate-btn inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+                  </button>
+                </header>
+
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">Python</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">NLP</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-sm py-gutter-xs font-mono text-mono-sm">
+                    <span data-design-text-token="mono-sm">LLM</span>
+                  </span>
+                  <span class="inline-flex items-center rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums">
+                    <span data-design-text-token="mono-sm">+11 more</span>
+                  </span>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">14 skills extracted</span>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Inspect Skills</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Run Action Bar -->
+      <section aria-label="Analysis action bar" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="run-summary-text" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">3 candidate resumes staged against 10 role skills</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Calculates match percentage, identifies missing skills, and generates learning paths.</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <span id="analysis-feedback" hidden data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Scoring complete · 3 reports ready</span>
+          <!-- COMPONENT: button-primary -->
+          <button id="analyze-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+            <span data-design-text-token="label-lg">Analyze Match &amp; Gaps</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const toggleJdBtn = document.getElementById('toggle-jd-btn');
+      const jdEditorPanel = document.getElementById('jd-editor-panel');
+      const browseFilesBtn = document.getElementById('browse-files-btn');
+      const resumeFileInput = document.getElementById('resume-file-input');
+      const jdSkillsContainer = document.getElementById('jd-skills-container');
+      const jdSkillCount = document.getElementById('jd-skill-count');
+      const candidateGrid = document.getElementById('candidate-grid');
+      const queueCountBadge = document.getElementById('queue-count-badge');
+      const runSummaryText = document.getElementById('run-summary-text');
+      const analyzeBtn = document.getElementById('analyze-btn');
+      const analysisFeedback = document.getElementById('analysis-feedback');
+
+      function updateCounts() {
+        const skillCount = jdSkillsContainer.querySelectorAll('[data-component-id="chip-input"]').length;
+        const candidateCount = candidateGrid.querySelectorAll('.candidate-card').length;
+        jdSkillCount.textContent = skillCount + ' skills active';
+        queueCountBadge.querySelector('span').textContent = candidateCount + ' ready';
+        runSummaryText.textContent = candidateCount + ' candidate resumes staged against ' + skillCount + ' role skills';
+      }
+
+      if (toggleJdBtn && jdEditorPanel) {
+        toggleJdBtn.addEventListener('click', function () {
+          const isHidden = jdEditorPanel.hasAttribute('hidden');
+          if (isHidden) {
+            jdEditorPanel.removeAttribute('hidden');
+            toggleJdBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            jdEditorPanel.setAttribute('hidden', '');
+            toggleJdBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      if (browseFilesBtn && resumeFileInput) {
+        browseFilesBtn.addEventListener('click', function () {
+          resumeFileInput.click();
+        });
+      }
+
+      jdSkillsContainer.addEventListener('click', function (e) {
+        const btn = e.target.closest('.skill-remove-btn');
+        if (btn) {
+          const chip = btn.closest('[data-component-id="chip-input"]');
+          if (chip) {
+            chip.remove();
+            updateCounts();
+          }
+        }
+      });
+
+      candidateGrid.addEventListener('click', function (e) {
+        const btn = e.target.closest('.remove-candidate-btn');
+        if (btn) {
+          const card = btn.closest('.candidate-card');
+          if (card) {
+            card.remove();
+            updateCounts();
+          }
+        }
+      });
+
+      if (analyzeBtn && analysisFeedback) {
+        analyzeBtn.addEventListener('click', function () {
+          analysisFeedback.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

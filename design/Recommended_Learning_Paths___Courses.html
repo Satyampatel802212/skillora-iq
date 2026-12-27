@@ -1,0 +1,558 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommended Learning Paths &amp; Courses — SkillLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b072eefd3a2dce2f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2563EB',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#5C0125',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7A1C3A',
+        'light-on-primary-container': '#FF89A4',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#003316',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004C24',
+        'light-on-tertiary-container': '#7ABC89',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#23191B',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E8D6D8',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F1',
+        'light-surface-container': '#FDE9EB',
+        'light-surface-container-high': '#F7E4E6',
+        'light-surface-container-highest': '#F1DEE0',
+        'light-on-surface': '#23191B',
+        'light-surface-variant': '#F8DCDF',
+        'light-on-surface-variant': '#554245',
+        'light-outline': '#887175',
+        'light-outline-variant': '#DBC0C4',
+        'light-inverse-surface': '#392E2F',
+        'light-inverse-on-surface': '#FFECEE',
+        'light-inverse-primary': '#FFB1C0',
+        'dark-primary': '#FFB1C0',
+        'dark-on-primary': '#63072A',
+        'dark-primary-container': '#7A1C3A',
+        'dark-on-primary-container': '#FF89A4',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#92D6A0',
+        'dark-on-tertiary': '#003919',
+        'dark-tertiary-container': '#004C24',
+        'dark-on-tertiary-container': '#7ABC89',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1113',
+        'dark-on-background': '#F1DEE0',
+        'dark-surface': '#1A1113',
+        'dark-surface-dim': '#1A1113',
+        'dark-surface-bright': '#423638',
+        'dark-surface-container-lowest': '#150C0D',
+        'dark-surface-container-low': '#23191B',
+        'dark-surface-container': '#271D1F',
+        'dark-surface-container-high': '#322729',
+        'dark-surface-container-highest': '#3D3234',
+        'dark-on-surface': '#F1DEE0',
+        'dark-surface-variant': '#554245',
+        'dark-on-surface-variant': '#DBC0C4',
+        'dark-outline': '#A38B8E',
+        'dark-outline-variant': '#554245',
+        'dark-inverse-surface': '#F1DEE0',
+        'dark-inverse-on-surface': '#392E2F',
+        'dark-inverse-primary': '#A03A57',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared App Shell Header (verbatim parity) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-xl">
+          <!-- Brand Mark -->
+          <a href="#intake" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full pr-gutter-xs">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">SkillLens</span>
+          </a>
+
+          <!-- Primary Navigation -->
+          <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs">
+            <a href="#intake" class="inline-flex items-center gap-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Intake &amp; Upload</span>
+            </a>
+            <a href="#match-report" class="inline-flex items-center gap-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Match &amp; Gap Report</span>
+            </a>
+            <a href="#learning-paths" aria-current="page" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-lg">
+              <span data-design-text-token="label-lg">Learning Paths</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Global Right Utility Slot -->
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant px-gutter-md py-gutter-xs font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">database</span>
+            <span data-design-text-token="mono-sm">REQ-204 Active</span>
+          </span>
+          <div class="inline-flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/60 bg-light-surface-container-lowest">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm">
+              <span data-design-text-token="label-sm">ER</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface hidden sm:inline">Elena Rostova</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workbench Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Heading -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Recommended Learning Paths</h1>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Curated courses and hands-on labs tailored to close each candidate&#39;s missing skills for Senior Backend Engineer (REQ-204).</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <span id="share-feedback" hidden data-design-text-token="label-md" class="font-label text-label-md text-success">Onboarding plan copied</span>
+          <!-- COMPONENT: button-primary -->
+          <button id="share-plan-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">Share Onboarding Plan</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Candidate Switcher Pills -->
+      <section aria-label="Select candidate learning path" class="flex flex-wrap items-center gap-gutter-sm">
+        <button type="button" data-candidate="maya" aria-pressed="true" class="path-tab-btn inline-flex items-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Maya Lin</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm opacity-90 tabular-nums">1 gap · 2 wks</span>
+        </button>
+
+        <button type="button" data-candidate="priya" aria-pressed="false" class="path-tab-btn inline-flex items-center gap-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-lg">Priya Nair</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2 gaps · 4 wks</span>
+        </button>
+
+        <button type="button" data-candidate="devon" aria-pressed="false" class="path-tab-btn inline-flex items-center gap-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-xs font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-lg">Devon Brooks</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4 gaps · 7 wks</span>
+        </button>
+      </section>
+
+      <!-- Candidate Readiness & Projected Impact Banner -->
+      <section aria-label="Projected readiness impact">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Selected candidate</span>
+            <h2 id="lp-candidate-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Maya Lin</h2>
+            <p id="lp-gap-summary" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Closing 1 missing skill: LLM Orchestration</p>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Current match</span>
+              <span id="lp-current-score" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">90%</span>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">arrow_forward</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Projected match</span>
+              <span id="lp-projected-score" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-success tabular-nums">100%</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col md:items-end gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Estimated ramp-up</span>
+            <span id="lp-total-hours" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary tabular-nums">18 hrs · 2 weeks</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">3 recommended modules</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Recommended Courses & Labs Grid -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Recommended curriculum</h2>
+          <span id="lp-module-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">3 modules</span>
+        </div>
+
+        <div id="courses-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Course Card 1 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center rounded-full bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">LLM Orchestration</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 hrs</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">LLM Agent &amp; Prompt Routing Patterns</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">DeepLearning.AI · Course</p>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Covers structured tool calling, fallback routing, and deterministic prompt chains for backend services.</p>
+            </div>
+
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Priority 1</span>
+              <button type="button" class="assign-course-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Include in Plan</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Course Card 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center rounded-full bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">LLM Orchestration</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">8 hrs</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Production RAG &amp; Eval Pipelines in FastAPI</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">SkillLens Labs · Hands-on Lab</p>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Build an async FastAPI retrieval pipeline backed by PostgreSQL pgvector with automated precision metrics.</p>
+            </div>
+
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Priority 2</span>
+              <button type="button" class="assign-course-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Include in Plan</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Course Card 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center rounded-full bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-xs font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">LLM Orchestration</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4 hrs</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Structured Extraction &amp; Guardrails</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Anthropic Academy · Capstone Project</p>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Implement schema-validated JSON extraction and latency budgets for high-volume document parsing.</p>
+            </div>
+
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Priority 3</span>
+              <button type="button" class="assign-course-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Include in Plan</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const learningData = {
+        maya: {
+          name: 'Maya Lin',
+          summary: 'Closing 1 missing skill: LLM Orchestration',
+          current: '90%',
+          projected: '100%',
+          hours: '18 hrs · 2 weeks',
+          courses: [
+            {
+              skill: 'LLM Orchestration',
+              hours: '6 hrs',
+              title: 'LLM Agent & Prompt Routing Patterns',
+              provider: 'DeepLearning.AI · Course',
+              desc: 'Covers structured tool calling, fallback routing, and deterministic prompt chains for backend services.',
+              priority: 'Priority 1'
+            },
+            {
+              skill: 'LLM Orchestration',
+              hours: '8 hrs',
+              title: 'Production RAG & Eval Pipelines in FastAPI',
+              provider: 'SkillLens Labs · Hands-on Lab',
+              desc: 'Build an async FastAPI retrieval pipeline backed by PostgreSQL pgvector with automated precision metrics.',
+              priority: 'Priority 2'
+            },
+            {
+              skill: 'LLM Orchestration',
+              hours: '4 hrs',
+              title: 'Structured Extraction & Guardrails',
+              provider: 'Anthropic Academy · Capstone Project',
+              desc: 'Implement schema-validated JSON extraction and latency budgets for high-volume document parsing.',
+              priority: 'Priority 3'
+            }
+          ]
+        },
+        priya: {
+          name: 'Priya Nair',
+          summary: 'Closing 2 missing skills: FastAPI, React',
+          current: '80%',
+          projected: '100%',
+          hours: '27 hrs · 4 weeks',
+          courses: [
+            {
+              skill: 'FastAPI',
+              hours: '7 hrs',
+              title: 'Async Python APIs with FastAPI & Pydantic v2',
+              provider: 'Real Python · Course',
+              desc: 'Design typed request/response schemas, dependency injection, and async database sessions.',
+              priority: 'Priority 1'
+            },
+            {
+              skill: 'FastAPI',
+              hours: '8 hrs',
+              title: 'FastAPI + PostgreSQL Microservices',
+              provider: 'TestDriven.io · Hands-on Lab',
+              desc: 'Deploy containerized FastAPI services with SQLAlchemy async migrations and integration tests.',
+              priority: 'Priority 2'
+            },
+            {
+              skill: 'React',
+              hours: '12 hrs',
+              title: 'React & TypeScript for Data Interfaces',
+              provider: 'Frontend Masters · Course',
+              desc: 'Build interactive skill-comparison views and state-driven upload workflows in React.',
+              priority: 'Priority 3'
+            }
+          ]
+        },
+        devon: {
+          name: 'Devon Brooks',
+          summary: 'Closing 4 missing skills: FastAPI, NLP, LLM Orchestration, pgvector',
+          current: '60%',
+          projected: '100%',
+          hours: '28 hrs · 7 weeks',
+          courses: [
+            {
+              skill: 'FastAPI',
+              hours: '7 hrs',
+              title: 'Async Python APIs with FastAPI & Pydantic v2',
+              provider: 'Real Python · Course',
+              desc: 'Transition from Django REST to high-concurrency FastAPI endpoints with automatic OpenAPI docs.',
+              priority: 'Priority 1'
+            },
+            {
+              skill: 'NLP',
+              hours: '10 hrs',
+              title: 'Applied NLP & Entity Extraction with spaCy',
+              provider: 'Explosion AI · Hands-on Lab',
+              desc: 'Train custom named-entity recognizers to extract skills, roles, and experience spans from resumes.',
+              priority: 'Priority 2'
+            },
+            {
+              skill: 'pgvector',
+              hours: '5 hrs',
+              title: 'Vector Similarity Search with pgvector',
+              provider: 'PostgreSQL Lab · Hands-on Lab',
+              desc: 'Index skill embeddings in PostgreSQL using HNSW for sub-10ms semantic candidate matching.',
+              priority: 'Priority 3'
+            }
+          ]
+        }
+      };
+
+      const tabButtons = document.querySelectorAll('.path-tab-btn');
+      const lpName = document.getElementById('lp-candidate-name');
+      const lpSummary = document.getElementById('lp-gap-summary');
+      const lpCurrent = document.getElementById('lp-current-score');
+      const lpProjected = document.getElementById('lp-projected-score');
+      const lpHours = document.getElementById('lp-total-hours');
+      const lpCount = document.getElementById('lp-module-count');
+      const coursesGrid = document.getElementById('courses-grid');
+      const shareBtn = document.getElementById('share-plan-btn');
+      const shareFeedback = document.getElementById('share-feedback');
+
+      function renderPath(id) {
+        const d = learningData[id];
+        if (!d) return;
+        lpName.textContent = d.name;
+        lpSummary.textContent = d.summary;
+        lpCurrent.textContent = d.current;
+        lpProjected.textContent = d.projected;
+        lpHours.textContent = d.hours;
+        lpCount.textContent = d.courses.length + ' modules';
+
+        coursesGrid.innerHTML = d.courses.map(function (c) {
+          return '<article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md h-full">' +
+            '<div class="flex flex-col gap-gutter-md">' +
+              '<div class="flex items-center justify-between gap-gutter-xs">' +
+                '<span class="inline-flex items-center rounded-full bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-xs font-mono text-mono-sm"><span data-design-text-token="mono-sm">' + c.skill + '</span></span>' +
+                '<span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">' + c.hours + '</span>' +
+              '</div>' +
+              '<div class="flex flex-col gap-gutter-xs">' +
+                '<h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">' + c.title + '</h3>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + c.provider + '</p>' +
+              '</div>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">' + c.desc + '</p>' +
+            '</div>' +
+            '<footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">' + c.priority + '</span>' +
+              '<button type="button" class="assign-course-btn inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change"><span data-design-text-token="label-md">Include in Plan</span></button>' +
+            '</footer>' +
+          '</article>';
+        }).join('');
+      }
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          tabButtons.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          renderPath(btn.getAttribute('data-candidate'));
+        });
+      });
+
+      coursesGrid.addEventListener('click', function (e) {
+        const btn = e.target.closest('.assign-course-btn');
+        if (!btn) return;
+        const label = btn.querySelector('span');
+        if (label.textContent === 'Include in Plan') {
+          label.textContent = 'Added to Plan';
+          btn.classList.remove('bg-light-surface-container-low', 'text-light-primary');
+          btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+        } else {
+          label.textContent = 'Include in Plan';
+          btn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+          btn.classList.add('bg-light-surface-container-low', 'text-light-primary');
+        }
+      });
+
+      if (shareBtn && shareFeedback) {
+        shareBtn.addEventListener('click', function () {
+          shareFeedback.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
